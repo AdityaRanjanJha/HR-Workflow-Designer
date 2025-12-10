@@ -4,12 +4,12 @@ A modern, interactive HR workflow designer built with React and React Flow. Desi
 
 ## Features
 
-- 🎨 **Visual Workflow Builder**: Drag and drop nodes to create complex HR workflows
-- 🔄 **Multiple Node Types**: Including approval, tasks, decisions, notifications, and more
-- 🎯 **Interactive Canvas**: Pan, zoom, and connect nodes with ease
-- 💾 **Mini Map**: Navigate large workflows efficiently
-- 🌙 **Dark Theme**: Modern, eye-friendly dark interface
-- ⚡ **Real-time Updates**: See changes instantly as you build
+- **Visual Workflow Builder**: Drag and drop nodes to create complex HR workflows
+- **Multiple Node Types**: Including approval, tasks, decisions, notifications, and more
+- **Interactive Canvas**: Pan, zoom, and connect nodes with ease
+- **Mini Map**: Navigate large workflows efficiently
+- **Dark Theme**: Modern, eye-friendly dark interface
+- **Real-time Updates**: See changes instantly as you build
 
 ## Node Types
 
@@ -70,26 +70,3 @@ The built files will be in the `dist` directory.
 - **Vite**: Fast build tool and dev server
 - **React Flow**: Workflow visualization library
 - **Lucide React**: Beautiful icon set
-
-## Project Structure
-
-```
-src/
-├── components/
-│   ├── CustomNode.jsx      # Custom node component
-│   ├── CustomNode.css      # Node styling
-│   ├── Sidebar.jsx         # Node palette sidebar
-│   └── Sidebar.css         # Sidebar styling
-├── App.jsx                 # Main application component
-├── App.css                 # Application styling
-├── main.jsx               # Application entry point
-└── index.css              # Global styles
-```
-
-## License
-
-MIT License - feel free to use this project for your own purposes.
-
-## Contributing
-
-Contributions are welcome! Feel free to open issues or submit pull requests.
