@@ -1,0 +1,119 @@
+.app {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  background-color: #1a1a1a;
+}
+
+.workflow-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.toolbar {
+  background: #2a2a2a;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #3a3a3a;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.toolbar h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #fff;
+  margin: 0;
+}
+
+.toolbar-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn {
+  padding: 0.5rem 1.25rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-secondary {
+  background: #3a3a3a;
+  color: #e0e0e0;
+  border: 1px solid #4a4a4a;
+}
+
+.btn-secondary:hover {
+  background: #4a4a4a;
+}
+
+.workflow-canvas {
+  flex: 1;
+  background: #1a1a1a;
+}
+
+/* React Flow Customization */
+.react-flow__node {
+  font-size: 12px;
+}
+
+.react-flow__edge-path {
+  stroke: #667eea;
+  stroke-width: 2;
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #764ba2;
+}
+
+.react-flow__handle {
+  width: 10px;
+  height: 10px;
+  background: #667eea;
+  border: 2px solid #fff;
+}
+
+.react-flow__handle:hover {
+  background: #764ba2;
+}
+
+.react-flow__controls {
+  background: #2a2a2a;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.react-flow__controls-button {
+  background: #2a2a2a;
+  border-bottom: 1px solid #3a3a3a;
+  color: #e0e0e0;
+}
+
+.react-flow__controls-button:hover {
+  background: #3a3a3a;
+}
+
+.react-flow__minimap {
+  background: #2a2a2a;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
